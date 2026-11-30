@@ -1,0 +1,18 @@
+part_id,part_description,supplier_id,category,target_price_eur,approved_sources,critical_part
+P001,"Main board PCBA, HD model",S01,PCBA / EMS,9.8,2,True
+P002,"Main board PCBA, 4K model",S01,PCBA / EMS,14.5,2,True
+P003,HDMI cable 1.5 m,S02,Cables,0.62,2,False
+P004,AV cable,S02,Cables,0.38,2,False
+P005,Power adapter 12V 1A,S03,Power supplies,1.45,2,True
+P006,Power adapter 12V 2A,S03,Power supplies,1.95,2,True
+P007,SoC chipset HD,S04,Chipsets,3.1,1,True
+P008,SoC chipset 4K,S04,Chipsets,5.4,1,True
+P009,SoC chipset HD (second source),S05,Chipsets,3.2,1,True
+P010,Plastic enclosure HD,S06,Plastic enclosures,0.85,2,False
+P011,Plastic enclosure 4K,S06,Plastic enclosures,1.1,2,False
+P012,Metal heatsink,S07,Metal parts,0.42,2,False
+P013,Metal bracket,S07,Metal parts,0.18,2,False
+P014,Retail box + insert,S08,Packaging,0.55,2,False
+P015,Remote control IR,S09,Remote controls,0.95,2,False
+P016,Tuner connector,S10,Connectors,0.21,2,False
+P017,USB connector,S10,Connectors,0.09,2,False

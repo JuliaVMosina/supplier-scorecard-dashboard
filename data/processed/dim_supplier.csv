@@ -1,0 +1,11 @@
+supplier_id,supplier_name,country,region,category,tier,esg_score,last_audit_date
+S01,Supplier A (EMS),China,Asia,PCBA / EMS,Strategic,82,2025-03-15
+S02,Supplier B (Cables),China,Asia,Cables,Tactical,58,2025-09-15
+S03,Supplier C (Power),Taiwan,Asia,Power supplies,Strategic,78,2025-04-15
+S04,Supplier D (Chipset),Taiwan,Asia,Chipsets,Strategic,85,2025-02-15
+S05,Supplier E (Chipset 2nd),Taiwan,Asia,Chipsets,Strategic,80,2025-06-15
+S06,Supplier F (Plastics),China,Asia,Plastic enclosures,Tactical,70,2025-05-15
+S07,Supplier G (Metal),Poland,Europe,Metal parts,Tactical,88,2025-08-15
+S08,Supplier H (Packaging),Estonia,Europe,Packaging,Tactical,90,2025-07-15
+S09,Supplier I (Remotes),China,Asia,Remote controls,Tactical,65,2025-10-15
+S10,Supplier J (Connectors),Malaysia,Asia,Connectors,Tactical,76,2025-01-15
