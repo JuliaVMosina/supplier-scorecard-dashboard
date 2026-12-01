@@ -51,7 +51,8 @@ python/generate_data.py          synthetic data generator (seed 42)
 data/processed/*.csv             model tables
 powerbi/dax-measures.md          all DAX measures and the scoring logic
 powerbi/Supplier_Scorecard.pbix  Power BI report
-assets/                          page screenshots + PDF export
+powerbi/supplier-scorecard-theme.json  report theme (colours, fonts, table style)
+assets/                          page screenshots
 ```
 
 **Tools:** Python (pandas, NumPy) · Power BI (DAX, star schema, drill-through, conditional formatting) · Julia Mosina · 2026
